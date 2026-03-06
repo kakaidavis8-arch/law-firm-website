@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matunda & Co. Advocates</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+--green:#0f3d2e;
+--gold:#c6a55c;
+--light:#f7f7f7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:white;color:#222;line-height:1.6}
+header{background:var(--green);color:white;padding:20px 40px;display:flex;justify-content:space-between;align-items:center}
+header h1{font-family:'Playfair Display',serif;font-size:26px}
+nav a{color:white;margin-left:20px;text-decoration:none;font-weight:500}
+nav a:hover{color:var(--gold)}
+.hero{height:85vh;background:linear-gradient(rgba(15,61,46,0.8),rgba(15,61,46,0.8)),url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:20px}
+.hero h2{font-family:'Playfair Display',serif;font-size:48px;margin-bottom:20px}
+.hero p{max-width:700px;margin:auto;margin-bottom:30px}
+.btn{background:var(--gold);color:black;padding:12px 22px;border:none;text-decoration:none;border-radius:4px;font-weight:600}
+.section{padding:80px 10%;}
+.section h3{font-family:'Playfair Display',serif;font-size:34px;margin-bottom:30px;color:var(--green)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.card{background:var(--light);padding:25px;border-left:4px solid var(--gold);border-radius:6px}
+.card h4{margin-bottom:10px;color:var(--green)}
+.contact{background:var(--green);color:white}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact input,.contact textarea{width:100%;padding:12px;margin-bottom:15px;border:none;border-radius:4px}
+.contact button{background:var(--gold);border:none;padding:12px 20px;font-weight:600}
+footer{background:#0a2c22;color:white;text-align:center;padding:25px;font-size:14px}
+@media(max-width:900px){
+.about,.contact-grid{grid-template-columns:1fr}
+.hero h2{font-size:36px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Matunda & Co. Advocates</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#practice">Practice Areas</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h2>Trusted Legal Excellence</h2>
+<p>Matunda & Co. Advocates is committed to delivering strategic legal solutions with professionalism, integrity, and dedication to our clients.</p>
+<a class="btn" href="#contact">Schedule Consultation</a>
+</div>
+</section>
+
+<section class="section" id="about">
+<h3>About Our Firm</h3>
+<div class="about">
+<p>Matunda & Co. Advocates is a modern law firm dedicated to providing exceptional legal representation to individuals, businesses, and institutions. Our mission is to combine deep legal knowledge with practical solutions that protect the interests of our clients.
+<br><br>
+Located in the heart of Westlands, Nairobi, the firm offers strategic legal counsel and representation across several practice areas while maintaining the highest standards of professionalism and ethics.</p>
+
+<p>Our philosophy is simple: every client deserves careful attention, strong advocacy, and clear communication. We focus on understanding each client's situation in detail in order to deliver results that truly matter.</p>
+</div>
+</section>
+
+<section class="section" id="practice">
+<h3>Practice Areas</h3>
+<div class="cards">
+<div class="card">
+<h4>Corporate & Commercial Law</h4>
+<p>Advising businesses on contracts, regulatory compliance, company formation, and commercial transactions.</p>
+</div>
+<div class="card">
+<h4>Litigation</h4>
+<p>Professional representation in civil and commercial disputes before courts and tribunals.</p>
+</div>
+<div class="card">
+<h4>Real Estate & Property Law</h4>
+<p>Legal assistance with property transactions, land disputes, and conveyancing.</p>
+</div>
+<div class="card">
+<h4>Family Law</h4>
+<p>Handling sensitive family matters including divorce, child custody, and succession.</p>
+</div>
+<div class="card">
+<h4>Employment Law</h4>
+<p>Advising employers and employees on contracts, disputes, and labor regulations.</p>
+</div>
+<div class="card">
+<h4>Legal Consultancy</h4>
+<p>Strategic legal guidance for individuals, entrepreneurs, and corporate clients.</p>
+</div>
+</div>
+</section>
+
+<section class="section contact" id="contact">
+<h3>Contact Us</h3>
+<div class="contact-grid">
+<div>
+<p><strong>Firm:</strong> Matunda & Co. Advocates</p>
+<p><strong>Email:</strong> nimrodmatunda@gmail.com</p>
+<p><strong>Phone:</strong> 0707273650</p>
+<p><strong>Location:</strong> Royal Offices Suite 35, 3rd Floor, Westlands, Nairobi</p>
+</div>
+
+<div>
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Matunda & Co. Advocates. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
